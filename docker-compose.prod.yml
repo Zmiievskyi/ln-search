@@ -1,6 +1,6 @@
 services:
   linkedin-search-api:
-    image: registry.luxembourg-2.cloud.gcore.dev/r_13863-29099-76-revops-registry/linkedin-search-api:latest
+    image: anton0509/api-linkedin-search:latest
     container_name: linkedin-search-api
     restart: unless-stopped
     ports:
