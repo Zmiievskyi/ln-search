@@ -18,9 +18,10 @@ ENV/
 .git/
 .gitignore
 
-# Environment
+# Environment & Credentials
 .env
 .env.local
+.registry
 
 # Documentation (exclude from Docker image)
 *.md

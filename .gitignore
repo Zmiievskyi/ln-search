@@ -11,10 +11,11 @@ __pycache__/
 *.so
 .Python
 
-# Environment variables
+# Environment variables & Credentials
 .env
 .env.local
 .env.*.local
+.registry
 
 # IDE
 .vscode/
