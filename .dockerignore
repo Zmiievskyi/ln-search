@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Git
+.git/
+.gitignore
+
+# Environment
+.env
+.env.local
+
+# Documentation (exclude from Docker image)
+*.md
+START_HERE.txt
+PROJECT_SUMMARY.md
+DOCKER_QUICK_START.txt
+
+# Tests
+test_serper.py

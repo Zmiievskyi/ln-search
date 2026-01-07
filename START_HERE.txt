@@ -1,0 +1,57 @@
+========================================
+  LINKEDIN SEARCH API
+  Production-Ready Independent API
+========================================
+
+DOCKER DEPLOYMENT (Recommended for Production):
+-----------------------------------------------
+docker-compose up -d
+
+QUICK START:
+------------
+1. cd LN_finder_by_name_and_company
+2. python -m venv venv
+3. venv\Scripts\activate  (Windows) or source venv/bin/activate (Linux/Mac)
+4. pip install -r requirements.txt
+5. Copy ENV_TEMPLATE.txt to .env and add your SERPER_API_KEY
+6. python src/api.py
+7. Open: http://localhost:${API_PORT}/docs (default port: 8000)
+
+GET API KEY:
+------------
+https://serper.dev/
+(Free: 2,500 searches/month)
+
+DOCUMENTATION:
+--------------
+- README.md (detailed documentation with examples)
+- DEPLOY.md (Docker deployment guide)
+- PROJECT_SUMMARY.md (Project overview)
+
+ENDPOINTS:
+----------
+GET  /              - API info
+GET  /health        - Health check for monitoring
+POST /search/linkedin  - Search LinkedIn profiles
+
+INTERACTIVE DOCS:
+-----------------
+http://localhost:${API_PORT}/docs (Swagger UI)
+http://localhost:${API_PORT}/redoc (ReDoc)
+
+NEW FEATURES:
+-------------
+- Comprehensive logging (INFO, DEBUG, ERROR)
+- Health check endpoint for monitoring
+- CORS support for browser access
+- Environment validation on startup
+- Detailed error handling (400, 500)
+- Dependency injection architecture
+
+TESTING:
+--------
+Health check: http://localhost:${API_PORT}/health
+Should return: {"status": "healthy", ...}
+
+========================================
+
